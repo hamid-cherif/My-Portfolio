@@ -546,17 +546,33 @@ document.documentElement.setAttribute('data-theme', savedTheme);
 const mobileToggle = document.getElementById('mobile-toggle');
 const mobileNav = document.getElementById('mobile-nav');
 
-const menuIcon = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>';
-const xIcon = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>';
+const iconSvg = (path) => `<svg class="w-6 h-6 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="${path}"></path></svg>`;
+const menuIcon = iconSvg('M4 6h16M4 12h16M4 18h16');
+const xIcon = iconSvg('M6 18L18 6M6 6l12 12');
 
-mobileToggle.addEventListener('click', () => {
-  mobileNav.classList.toggle('hidden');
-  if (mobileNav.classList.contains('hidden')) {
-    mobileToggle.innerHTML = menuIcon;
-  } else {
-    mobileToggle.innerHTML = xIcon;
+function setMobileMenu(open) {
+  mobileNav.classList.toggle('hidden', !open);
+  mobileToggle.innerHTML = open ? xIcon : menuIcon;
+  mobileToggle.setAttribute('aria-expanded', String(open));
+}
+
+const isMobileMenuOpen = () => !mobileNav.classList.contains('hidden');
+
+mobileToggle.addEventListener('click', () => setMobileMenu(!isMobileMenuOpen()));
+
+// Close the menu when tapping outside it. iOS Safari does not reliably send
+// click events for taps on plain page content, so listen for pointerdown.
+document.addEventListener('pointerdown', (e) => {
+  if (isMobileMenuOpen() && !mobileNav.contains(e.target) && !mobileToggle.contains(e.target)) {
+    setMobileMenu(false);
   }
 });
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && isMobileMenuOpen()) setMobileMenu(false);
+});
+
+document.getElementById('lang-select-mobile').addEventListener('change', () => setMobileMenu(false));
 
 // Smooth scrolling for navigation links
 function scrollToSection(sectionId) {
@@ -573,7 +589,7 @@ document.querySelectorAll('nav a[href^="#"]').forEach(link => {
     const targetId = link.getAttribute('href').substring(1);
     scrollToSection(targetId);
     // Close mobile menu if open
-    mobileNav.classList.add('hidden');
+    setMobileMenu(false);
   });
 });
 
