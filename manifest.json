@@ -4,8 +4,8 @@
   "description": "Cybersecurity Researcher and Security Analyst specializing in Web Application Security, Incident Response, and Governance.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#10b981",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
   "orientation": "portrait-primary",
   "scope": "/",
   "icons": [
