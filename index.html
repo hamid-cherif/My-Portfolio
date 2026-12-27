@@ -9,73 +9,20 @@
     <meta name="author" content="Hamid Cherif Issa">
     <meta property="og:title" content="Hamid Cherif Issa - Cybersecurity Analyst">
     <meta property="og:description" content="Cybersecurity Researcher and Security Professional specializing in Web Application Security, Incident Response, and Governance.">
-    <meta property="og:image" content="public/profile_photo.jpg">
+    <meta property="og:image" content="https://hamid-cherif.github.io/My-Portfolio/attached_assets/images/profile_photo.jpg">
     <meta property="og:url" content="https://hamidcherif.com">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#0f172a">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#f8fafc">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <link rel="apple-touch-icon" href="public/favicon.jpg">
     <link rel="manifest" href="manifest.json">
     <link rel="icon" href="public/favicon.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap"></noscript>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        darkMode: ['selector', '[data-theme="dark"]'],
-        theme: {
-          extend: {
-            colors: {
-              background: 'var(--background)',
-              foreground: 'var(--foreground)',
-              card: 'var(--card)',
-              'card-foreground': 'var(--card-foreground)',
-              primary: 'var(--primary)',
-              'primary-foreground': 'var(--primary-foreground)',
-              secondary: 'var(--secondary)',
-              'secondary-foreground': 'var(--secondary-foreground)',
-              muted: 'var(--muted)',
-              'muted-foreground': 'var(--muted-foreground)',
-              accent: 'var(--accent)',
-              'accent-foreground': 'var(--accent-foreground)',
-              destructive: 'var(--destructive)',
-              'destructive-foreground': 'var(--destructive-foreground)',
-              border: 'var(--border)',
-              input: 'var(--input)',
-              ring: 'var(--ring)',
-              // Semantic colors for theme-aware styling
-              slate: {
-                50: 'var(--slate-50)',
-                100: 'var(--slate-100)',
-                200: 'var(--slate-200)',
-                600: 'var(--slate-600)',
-                700: 'var(--slate-700)',
-                800: 'var(--slate-800)',
-              },
-              blue: {
-                50: 'var(--blue-50)',
-                100: 'var(--blue-100)',
-                200: 'var(--blue-200)',
-                500: 'var(--blue-500)',
-                600: 'var(--blue-600)',
-              },
-              indigo: {
-                100: 'var(--indigo-100)',
-              },
-            },
-            fontFamily: {
-              sans: ['Space Grotesk', 'sans-serif'],
-              mono: ['JetBrains Mono', 'monospace'],
-            },
-          },
-        },
-      }
-    </script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap">
     <!-- Change the ?v= number here and on script.js whenever either file changes, so browsers load the new version -->
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style.css?v=3">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -86,7 +33,7 @@
       "url": "https://hamidcherif.com",
       "sameAs": [
         "https://www.linkedin.com/in/hamidcherifissa",
-        "https://github.com/hamidcherif"
+        "https://github.com/hamid-cherif"
       ],
       "knowsAbout": [
         "Cybersecurity Analysis",
@@ -112,844 +59,284 @@
       gtag('config', 'G-XXXXXXXXXX');
     </script>
 </head>
-<body class="bg-background text-foreground">
-    <!-- Loading Animation -->
-    <div id="loading" class="fixed inset-0 bg-background z-50 flex items-center justify-center transition-opacity duration-500">
-            <div class="flex flex-col items-center gap-4">
-            <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-primary"></div>
-            <p class="text-muted-foreground text-sm" data-i18n="ui.loading">Loading...</p>
-        </div>
-    </div>
-
-    <!-- Navbar -->
-    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
-        <div class="container mx-auto px-4 md:px-6 flex items-center justify-between py-4">
-            <a href="#hero" class="flex items-center gap-3 font-bold text-xl text-slate-600 tracking-tight">
-                <!-- <div class="w-8 h-8 logo-gradient rounded-lg flex items-center justify-center">
-                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
-                    </svg>
-                </div> -->
-                <span class="text-blue-600">hamidcherif</span>
-            </a>
-
-            <!-- Desktop Nav -->
-            <div class="hidden md:flex items-center gap-6">
-                <a href="#about" class="nav-link text-slate-600 hover:text-blue-600 font-medium transition-colors">
-                    <span data-i18n="nav.about">About</span>
-                    <span class="nav-underline"></span>
-                </a>
-                <a href="#experience" class="nav-link text-slate-600 hover:text-blue-600 font-medium transition-colors">
-                    <span data-i18n="nav.experience">Experience</span>
-                    <span class="nav-underline"></span>
-                </a>
-                <a href="#projects" class="nav-link text-slate-600 hover:text-blue-600 font-medium transition-colors">
-                    <span data-i18n="nav.projects">Projects</span>
-                    <span class="nav-underline"></span>
-                </a>
-                <a href="#skills" class="nav-link text-slate-600 hover:text-blue-600 font-medium transition-colors">
-                    <span data-i18n="nav.skills">Skills</span>
-                    <span class="nav-underline"></span>
-                </a>
-                <a href="#contact" class="nav-link text-slate-600 hover:text-blue-600 font-medium transition-colors">
-                    <span data-i18n="nav.contact">Contact</span>
-                    <span class="nav-underline"></span>
-                </a>
-
-                <!-- Language select (desktop) -->
-                <select id="lang-select" class="ml-2 p-2 rounded-md border border-slate-200 hover:bg-slate-100 transition-colors text-sm font-mono">
-                    <option value="en">English</option>
-                    <option value="fr">Français</option>
-                </select>
-            </div>
-
-            <!-- Mobile Toggle -->
-            <button id="mobile-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav" class="md:hidden p-2 rounded-lg hover:bg-slate-100 transition-colors">
-                <svg class="w-6 h-6 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                </svg>
-            </button>
-        </div>
-
-            <!-- Mobile Nav -->
-        <div id="mobile-nav" class="md:hidden absolute top-full left-0 right-0 bg-white/95 backdrop-blur-md border-b border-slate-200 p-4 flex flex-col gap-4 hidden shadow-lg">
-            <a href="#about" class="text-lg font-medium text-slate-700 hover:text-blue-600 transition-colors py-2"><span data-i18n="nav.about">About</span></a>
-            <a href="#experience" class="text-lg font-medium text-slate-700 hover:text-blue-600 transition-colors py-2"><span data-i18n="nav.experience">Experience</span></a>
-            <a href="#projects" class="text-lg font-medium text-slate-700 hover:text-blue-600 transition-colors py-2"><span data-i18n="nav.projects">Projects</span></a>
-            <a href="#skills" class="text-lg font-medium text-slate-700 hover:text-blue-600 transition-colors py-2"><span data-i18n="nav.skills">Skills</span></a>
-            <a href="#contact" class="text-lg font-medium text-slate-700 hover:text-blue-600 transition-colors py-2"><span data-i18n="nav.contact">Contact</span></a>
-
-            <!-- Language select (mobile) -->
-            <div class="flex items-center gap-2">
-                <select id="lang-select-mobile" class="text-lg font-medium text-slate-700 hover:text-blue-600 transition-colors py-2 bg-transparent">
-                    <option value="en">English</option>
-                    <option value="fr">Français</option>
-                </select>
-            </div>
-        </div>
+<body>
+  <header class="nav">
+    <nav class="nav-bar" aria-label="Menu">
+      <a class="brand" href="#hero">hamidcherif</a>
+      <div class="nav-links" id="nav-links">
+        <a href="#hero" data-i18n="nav.home">Home</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#projects" data-i18n="nav.portfolio">Portfolio</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="nav-tools">
+        <button class="tool" id="lang-toggle" type="button">FR</button>
+        <button class="tool" id="theme-toggle" type="button" aria-label="Light or dark theme"></button>
+        <button class="tool" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"></button>
+      </div>
     </nav>
+  </header>
 
-    <!-- Hero -->
-    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-32 pb-12 lg:pt-16 lg:pb-0">
-        <!-- Professional background pattern -->
-        <div class="absolute inset-0 opacity-5">
-            <div class="absolute inset-0 hero-pattern"></div>
+  <main>
+    <section class="hero" id="hero">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div>
+          <h1><span class="gradient" data-i18n="hero.line1">Welcome to</span> <span data-i18n="hero.line2">My Portfolio</span></h1>
+          <p class="sr-only" data-i18n="hero.description_short">Security Operations Analyst &amp; Researcher.</p>
+          <p class="role" id="role" aria-hidden="true"></p>
+          <p class="hero-text" data-i18n="hero.text">I blend SOC operations and security research with incident response and governance frameworks, bridging the gap between real-time defense and strategic oversight.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects"><span data-i18n="hero.projects">View Projects</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn" href="#contact"><span data-i18n="hero.contact">Contact Me</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></a>
+            <a class="btn" href="attached_assets/images/hamidcherif_cv.pdf" target="_blank" rel="noopener"><span data-i18n="hero.cv">Download CV</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6v20h12V6zM14 2v4h4M12 11v6M9 14l3 3 3-3"/></svg></a>
+          </div>
+          <div class="find"><span data-i18n="hero.find">FIND ME</span>
+            <a href="https://github.com/hamid-cherif" aria-label="GitHub" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2m12 4v-3.5c0-1 .1-1.400-.5-2 2.800-.3 5.500-1.400 5.500-6a4.600 4.600 0 0 0-1.300-3.200 4.200 4.200 0 0 0-.1-3.200s-1.100-.3-3.500 1.300a12 12 0 0 0-6.200 0C6.500 2.800 5.400 3.100 5.400 3.100a4.200 4.200 0 0 0-.1 3.200A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.6-.6 1.200-.5 2V21"/></svg></a>
+            <a href="https://www.linkedin.com/in/hamidcherifissa" aria-label="LinkedIn" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v11M4 4v.5M9 20V9M9 13c0-5 9-6 9 0v7"/></svg></a>
+            <a href="mailto:hamid.cherif.dev@gmail.com" aria-label="Email"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg></a>
+          </div>
         </div>
-
-        <div class="container mx-auto px-4 z-10 relative">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center max-w-7xl mx-auto">
-                <!-- Left side -->
-                <div class="order-2 lg:order-1 animate-fade-in-left">
-                    <div class="flex items-center gap-3 text-primary font-mono mb-6 bg-blue-50 w-fit px-4 py-2 rounded-full border border-blue-200">
-                        <div class="w-3 h-3 rounded-full bg-blue-500 animate-pulse"></div>
-                        <span class="text-sm tracking-wider font-medium" data-i18n="hero.welcome">Welcome</span>
-                    </div>
-
-                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 text-slate-800">
-                        <span class="block" data-i18n="hero.greeting">Hi, I'm</span>
-                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600 text-gradient">Hamid Cherif Issa</span>
-                    </h1>
-
-                    <div class="text-xl md:text-2xl text-slate-600 font-medium mb-8" data-i18n="hero.description_short">
-                        Security Operations Analyst & Researcher.
-                    </div>
-
-                    <div class="flex flex-col sm:flex-row gap-4 animate-fade-in-up animate-delay-400">
-                        <button onclick="scrollToSection('contact')" class="btn primary hover-lift shadow-lg">
-                            <svg class="mr-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
-                            </svg>
-                            <span data-i18n="hero.contact">Get In Touch</span>
-                        </button>
-                        <button onclick="scrollToSection('projects')" class="btn outline hover-glow shadow-md">
-                            <svg class="mr-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
-                            </svg>
-                            <span data-i18n="hero.projects">View Projects</span>
-                        </button>
-                        <button onclick="window.open('attached_assets/images/hamidcherif_cv.pdf')" class="btn ghost hover-lift">
-                            <svg class="mr-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
-                            </svg>
-                            <span data-i18n="hero.cv">Download CV</span>
-                        </button>
-                    </div>
-                </div>
-
-
-                <!-- Right side -->
-                <div class="order-1 lg:order-2 flex justify-center lg:justify-end gap-4 animate-fade-in-left animate-fade-in-right animate-delay-200">
-                    <div class="relative">
-                        <div class="w-64 h-64 min-[375px]:w-80 min-[375px]:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden shadow-2xl bg-transparent">
-                            <img src="attached_assets/images/profile_photo.jpg" alt="Hamid Cherif Issa" class="w-full h-full object-cover rounded-full transition-transform duration-500 hover:scale-105">
-                        </div>
-                        <div class="absolute -top-4 -right-4 w-8 h-8 bg-blue-500 rounded-full animate-pulse"></div>
-                        <div class="absolute -bottom-4 -left-4 w-6 h-6 bg-indigo-500 rounded-full animate-pulse" style="animation-delay: 0.5s;"></div>
-                        <!-- Professional badges -->
-                        <div class="absolute -top-2 -left-2 bg-white rounded-full p-2 shadow-lg border border-blue-100">
-                            <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
-                            </svg>
-                        </div>
-                    </div>
-                </div>
+        <div class="badge-area">
+          <div class="badge" id="badge">
+            <div class="strap" aria-hidden="true">HAMID CHERIF</div>
+            <div class="clip" aria-hidden="true"></div>
+            <div class="card-id">
+              <div class="slot"></div>
+              <div class="job"><small>CYBERSECURITY</small><b>SOC ANALYST</b></div>
+              <div class="photo"><img src="attached_assets/images/profile_photo.jpg" alt="Hamid Cherif Issa" draggable="false"><span>HAMID CHERIF ISSA</span></div>
+              <div class="foot">PORTFOLIO <small>Detect · Respond · Govern</small></div>
             </div>
+          </div>
         </div>
-
-        <!-- Scroll indicator -->
-        <div class="hidden lg:block absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-            <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
-            </svg>
-        </div>
+      </div>
     </section>
 
-    <!-- About -->
-    <section id="about" class="py-24 bg-slate-50">
-        <div class="container mx-auto px-4 md:px-6">
-            <div class="grid md:grid-cols-2 gap-16 items-center mb-20">
-                <div class="">
-                    <h2 class="text-4xl font-bold mb-8 text-slate-800">
-                        <span class="text-blue-600 font-mono">01.</span> <span data-i18n="sections.about.title">About Me</span>
-                    </h2>
-                    <div class="text-slate-600 space-y-6">
-                        <p class="text-lg leading-relaxed" data-i18n="about.paragraph1">
-                            I am a dedicated security operations analyst specializing in defensive security,
-                            incident response, and governance frameworks. My approach combines technical proficiency
-                            with strategic thinking to protect organizations from evolving cyber threats.
-                        </p>
-                        <p class="leading-relaxed" data-i18n="about.paragraph2">
-                            Currently pursuing advanced research in cybersecurity with a focus on incident response and governance & policy.
-                            I focus on developing comprehensive frameworks that bridge the gap between technical
-                            implementation and strategic governance.
-                        </p>
-                    </div>
-
-                    <!-- Key highlights -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-10">
-                        <div class="bg-white border border-slate-200 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                            <div class="flex items-center gap-3 mb-3">
-                                <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
-                                    <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
-                                    </svg>
-                                </div>
-                                <div>
-                                    <div class="font-semibold text-slate-800" data-i18n="about.card1.title">Research Focus</div>
-                                    <div class="text-sm text-slate-500" data-i18n="about.card1.subtitle">National Security</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="bg-white border border-slate-200 p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                            <div class="flex items-center gap-3 mb-3">
-                                <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center">
-                                    <svg class="w-5 h-5 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-                                    </svg>
-                                </div>
-                                <div>
-                                    <div class="font-semibold text-slate-800" data-i18n="about.card2.title">Technical Mindset</div>
-                                    <div class="text-sm text-slate-500" data-i18n="about.card2.subtitle">Defensive Security</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="relative">
-                    <div class="bg-white border border-slate-200 p-8 rounded-2xl shadow-lg">
-                        <div class="flex items-center gap-3 mb-6 border-b border-slate-100 pb-4">
-                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
-                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
-                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
-                            <div class="ml-auto font-mono text-sm text-slate-500">security-framework:~</div>
-                        </div>
-                        <div class="font-mono text-sm space-y-3">
-                            <div><span class="text-blue-600">➜</span> <span class="text-slate-600">whoami</span></div>
-                            <div class="text-slate-800 font-medium">Hamid Cherif Issa</div>
-                            <div><span class="text-blue-600">➜</span> <span class="text-slate-600">cat mission.txt</span></div>
-                            <div class="text-slate-700 italic" data-i18n="about.mission">"To bridge the gap between technical security operations and institutional governance, ensuring critical infrastructures are resilient by design and secure by practice."</div>
-                            <div><span class="text-blue-600">➜</span> <span class="text-slate-600">./status</span></div>
-                            <div class="text-blue-600 font-medium" data-i18n="about.status">Research Active <span class="animate-pulse">_</span></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="section about" id="about">
+      <div class="wrap">
+        <h2 class="section-title" data-i18n="sections.about.title">About Me</h2>
+        <div class="about-grid reveal">
+          <div>
+            <span class="pill" data-i18n="about.pill">Defensive security · Research</span>
+            <h3 class="about-name"><span class="gradient" data-i18n="hero.greeting">Hi, I'm</span> <span>Hamid</span> <span>Cherif Issa</span></h3>
+            <a class="btn btn-primary" href="#contact" data-i18n="about.cta">Work with me</a>
+          </div>
+          <div class="portrait"><img src="attached_assets/images/profile_photo.jpg" alt="" loading="lazy"></div>
+          <div class="about-copy">
+            <p data-i18n="about.paragraph1">I am a dedicated security operations analyst specializing in defensive security, incident response, and governance frameworks. My approach combines technical proficiency with strategic thinking to protect organizations from evolving cyber threats.</p>
+            <p data-i18n="about.paragraph2">Currently pursuing advanced research in cybersecurity with a focus on incident response and governance &amp; policy. I focus on developing comprehensive frameworks that bridge the gap between technical implementation and strategic governance.</p>
+            <a class="btn" href="#projects"><span data-i18n="about.explore">Explore my projects</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
         </div>
+
+        <div class="timeline">
+          <div class="reveal" id="education">
+            <h2 class="column-title" data-i18n="sections.education.title">Education</h2>
+          <article class="panel">
+            <h3 data-i18n="education.item1.title">MSC in Computing (by research) in Cyber Security</h3>
+            <p class="place" data-i18n="education.item1.institution">Asia Pacific University (APU), Kuala Lumpur, Malaysia</p>
+            <p data-i18n="education.item1.text">Research-focused master's program covering current threats, defensive strategies and security solutions through Design Science Research.</p>
+            <time data-i18n="education.item1.period">2025 - Present</time>
+          </article>
+          <article class="panel">
+            <h3 data-i18n="education.item2.title">BSC in Cybersecurity</h3>
+            <p class="place" data-i18n="education.item2.institution">Reva University, Bangalore, India</p>
+            <p data-i18n="education.item2.text">A rigorous foundation in ethical hacking, network security and defensive strategies, with information security management and data privacy.</p>
+            <time data-i18n="education.item2.period">2022 - 2025</time>
+          </article>
+          <article class="panel">
+            <h3 data-i18n="education.item3.title">Bachelor of SME Management</h3>
+            <p class="place" data-i18n="education.item3.institution">ISG, Algiers, Algeria</p>
+            <p data-i18n="education.item3.text">Business education in strategic planning, operations, financial analysis and entrepreneurship for small and medium enterprises.</p>
+            <time data-i18n="education.item3.period">2017 - 2020</time>
+          </article>
+          </div>
+          <div class="reveal" id="experience">
+            <h2 class="column-title" data-i18n="sections.experience.title">Professional Experience</h2>
+            <article class="panel">
+              <h3 data-i18n="experience.jobTitle">Cybersecurity Intern</h3>
+              <p class="place" data-i18n="experience.company">SecIQ Technologies LLP, Bangalore, India</p>
+              <ul class="dots">
+                <li data-i18n="experience.bullet1">Conducted vulnerability assessments based on OWASP - 2021 Top 10 methodology.</li>
+                <li data-i18n="experience.bullet2">Performed penetration testing to identify system weaknesses.</li>
+                <li data-i18n="experience.bullet3">Analyzed security incidents and drafted comprehensive remediation reports.</li>
+                <li data-i18n="experience.bullet4">Automated security testing within CI/CD pipelines to enable DevSecOps practices.</li>
+              </ul>
+              <time data-i18n="experience.period">Feb 2025 - June 2025</time>
+            </article>
+          </div>
+        </div>
+
+        <div class="stats reveal">
+        <div class="stat edge"><b class="gradient">4</b><h3 data-i18n="stats.projects">Projects</h3><p data-i18n="stats.projectsText">Offensive and defensive security labs</p></div>
+        <div class="stat edge"><b class="gradient">3</b><h3 data-i18n="stats.certs">Certifications</h3><p data-i18n="stats.certsText">ISC2, Cisco and Pearson</p></div>
+        <div class="stat edge"><b class="gradient">3</b><h3 data-i18n="stats.langs">Languages</h3><p data-i18n="stats.langsText">English, French and Arabic</p></div>
+        <div class="stat edge"><b class="gradient">3</b><h3 data-i18n="stats.countries">Countries</h3><p data-i18n="stats.countriesText">Studies in Malaysia, India and Algeria</p></div>
+        </div>
+      </div>
     </section>
 
-    <!-- Education -->
-    <section id="education" class="py-24 bg-white">
-        <div class="container mx-auto px-4 md:px-6">
-            <h2 class="text-4xl font-bold mb-16 text-center text-slate-800">
-                <span class="text-blue-600 font-mono">02.</span> <span data-i18n="sections.education.title">Education</span>
-            </h2>
-
-            <div class="max-w-4xl mx-auto space-y-8">
-                <div class="bg-white border border-slate-200 p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                    <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-6">
-                        <div class="flex-1">
-                            <h3 class="text-2xl font-bold text-slate-800 mb-2" data-i18n="education.item1.title">MSC in Computing (by research) in Cyber Security</h3>
-                            <p class="text-blue-600 font-semibold text-lg mb-1" data-i18n="education.item1.institution">Asia Pacific University (APU), Kuala Lumpur, Malaysia</p>
-                            <p class="text-slate-500 font-medium" data-i18n="education.item1.description">Research Project: Cybersecurity framework for incident response and governance to strengthen e-government resilience in Chad</p>
-                        </div>
-                        <div class="text-slate-500 font-mono font-medium mt-2 md:mt-0 md:ml-6" data-i18n="education.item1.period">
-                            2025 - Present
-                        </div>
-                    </div>
-                    <p class="text-slate-600 leading-relaxed">
-                        Advanced research-focused master's program specializing in cyber security, focusing on cutting-edge threats,
-                        defensive strategies, and innovative security solutions through Design Science Research methodology.
-                    </p>
-                </div>
-
-                <div class="bg-white border border-slate-200 p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                    <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-6">
-                        <div class="flex-1">
-                            <h3 class="text-2xl font-bold text-slate-800 mb-2" data-i18n="education.item2.title">BSC in Cybersecurity</h3>
-                            <p class="text-blue-600 font-semibold text-lg mb-1" data-i18n="education.item2.institution">Reva University, Bangalore, India</p>
-                        </div>
-                        <div class="text-slate-500 font-mono font-medium mt-2 md:mt-0 md:ml-6" data-i18n="education.item2.period">
-                            2022 - 2025
-                        </div>
-                    </div>
-                    <p class="text-slate-600 leading-relaxed">
-                        Comprehensive bachelor's degree providing a rigorous foundation in ethical hacking, network security,
-                        and defensive strategies, bridging technical security architecture with strategic information security
-                        management and data privacy.
-                    </p>
-                </div>
-
-                <div class="bg-white border border-slate-200 p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                    <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-6">
-                        <div class="flex-1">
-                            <h3 class="text-2xl font-bold text-slate-800 mb-2" data-i18n="education.item3.title">Bachelor of SME Management</h3>
-                            <p class="text-blue-600 font-semibold text-lg mb-1" data-i18n="education.item3.institution">ISG, Algiers, Algeria</p>
-                        </div>
-                        <div class="text-slate-500 font-mono font-medium mt-2 md:mt-0 md:ml-6" data-i18n="education.item3.period">
-                            2017 - 2020
-                        </div>
-                    </div>
-                    <p class="text-slate-600 leading-relaxed">
-                        Business education focused on small and medium enterprise management, including strategic planning,
-                        operations, financial analysis, and entrepreneurial skills that complement technical expertise.
-                    </p>
-                </div>
-            </div>
+    <section class="section" id="projects">
+      <div class="wrap">
+        <h2 class="section-title" data-i18n="portfolio.title">Portfolio</h2>
+        <p class="section-sub" data-i18n="projects.subtitle">Hands-on implementation of security concepts and industry-recognized qualifications.</p>
+        <div class="tabs" role="tablist" aria-label="Portfolio">
+          <button type="button" role="tab" id="tab-work" aria-controls="panel-work" aria-selected="true" tabindex="0" data-i18n="tabs.work">Projects</button>
+          <button type="button" role="tab" id="tab-certs" aria-controls="panel-certs" aria-selected="false" tabindex="-1" data-i18n="tabs.certs">Certificates</button>
+          <button type="button" role="tab" id="tab-research" aria-controls="panel-research" aria-selected="false" tabindex="-1" data-i18n="tabs.research">Research</button>
+          <button type="button" role="tab" id="tab-stack" aria-controls="panel-stack" aria-selected="false" tabindex="-1" data-i18n="tabs.stack">Tech Stack</button>
         </div>
+        <div class="cards" id="panel-work" role="tabpanel" aria-labelledby="tab-work">
+          <article class="project edge reveal">
+            <div class="cover" style="--from:#1d4ed8;--to:#4f46e5"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 4v5c0 5-4 8-9 9-5-1-9-4-9-9V7zM12 8v5M12 16v.5"/></svg></div>
+            <div class="project-body">
+              <p class="tag-line" data-i18n="projects.project1.tag">Web security · VAPT</p>
+              <h3 data-i18n="projects.project1.title">Web App Penetration Testing</h3>
+              <p class="summary" data-i18n="projects.project1.description">Comprehensive security audit of a mock financial application identifying critical OWASP Top 10 vulnerabilities including SQL Injection and Broken Access Control.</p>
+              <button class="btn" type="button" data-details><span data-i18n="projects.details">Details</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
+            <div class="details" hidden>
+              <ul class="dots">
+                <li data-i18n="projects.project1.bullet1">A01 - Broken Access Control: Exploited BOLA and IDOR vulnerabilities to access unauthorized vehicle data and mechanic reports; achieved full Account Takeover by bypassing OTP rate-limiting via API version downgrading (v3 to v2).</li>
+                <li data-i18n="projects.project1.bullet2">A05 - Security Misconfiguration: Identified excessive data exposure and dangerous HTTP methods on public endpoints; executed a Layer 7 DoS by exploiting missing rate limits.</li>
+                <li data-i18n="projects.project1.bullet3">Defense &amp; Remediation: Developed actionable mitigation strategies including Role-Based Access Control (RBAC) implementation and secure header configurations to enhance organizational resilience.</li>
+              </ul>
+              <ul class="chips"><li>Burp Suite</li><li>OWASP</li><li>Manual Testing</li></ul>
+            </div>
+          </article>
+          <article class="project edge reveal">
+            <div class="cover" style="--from:#1e3a8a;--to:#2563eb"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.500 1.500M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.500-1.500"/></svg></div>
+            <div class="project-body">
+              <p class="tag-line" data-i18n="projects.project2.tag">Network security · Python</p>
+              <h3 data-i18n="projects.project2.title">ARP Cache Poisoning Tool</h3>
+              <p class="summary" data-i18n="projects.project2.description">Developed a Python-based network utility to demonstrate Man-in-the-Middle (MitM) attacks and test network resilience against spoofing.</p>
+              <button class="btn" type="button" data-details><span data-i18n="projects.details">Details</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
+            <div class="details" hidden>
+              <ul class="dots">
+                <li data-i18n="projects.project2.bullet1">Adversary Simulation: Engineered a script using Scapy to inject spoofed ARP replies, poisoning the ARP cache to redirect traffic through an attacker machine.</li>
+                <li data-i18n="projects.project2.bullet2">Traffic Interception: Utilized Wireshark to intercept and analyze captured network traffic demonstrating eavesdropping on redirected communications.</li>
+                <li data-i18n="projects.project2.bullet3">Defense Implementation: Documented countermeasures such as Static ARP entries to prevent dynamic cache manipulation.</li>
+              </ul>
+              <ul class="chips"><li>Python</li><li>Scapy</li><li>Networking</li></ul>
+            </div>
+          </article>
+          <article class="project edge reveal">
+            <div class="cover" style="--from:#3730a3;--to:#3b82f6"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg></div>
+            <div class="project-body">
+              <p class="tag-line" data-i18n="projects.project3.tag">Traffic analysis · Python</p>
+              <h3 data-i18n="projects.project3.title">Packet Sniffer &amp; Analyzer</h3>
+              <p class="summary" data-i18n="projects.project3.description">Developed a custom network monitoring tool using Python and raw sockets to capture and dissect live TCP/IP traffic for real-time security analysis.</p>
+              <button class="btn" type="button" data-details><span data-i18n="projects.details">Details</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
+            <div class="details" hidden>
+              <ul class="dots">
+                <li data-i18n="projects.project3.bullet1">Custom Protocol Dissection: Engineered a packet parser to decode Ethernet frames and IP/TCP headers extracting source/destination IPs, ports, and flags.</li>
+                <li data-i18n="projects.project3.bullet2">Real-time Traffic Monitoring: Implemented a low-level socket interface to intercept live data streams for visibility into protocol communications.</li>
+                <li data-i18n="projects.project3.bullet3">Anomaly Detection: Designed logic to identify suspicious patterns like port scanning or unusual traffic volume.</li>
+                <li data-i18n="projects.project3.bullet4">Operational Security: Documented specifications for deploying the sniffer in a secure, monitored environment.</li>
+              </ul>
+              <ul class="chips"><li>Python</li><li>Sockets</li><li>Traffic Analysis</li></ul>
+            </div>
+          </article>
+          <article class="project edge reveal">
+            <div class="cover" style="--from:#172554;--to:#4338ca"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM8 20h8M12 16v4M7 11l3-3 3 3 4-4"/></svg></div>
+            <div class="project-body">
+              <p class="tag-line" data-i18n="projects.project4.tag">Blue team · SOC lab</p>
+              <h3 data-i18n="projects.project4.title">SOC Analysis 101</h3>
+              <p class="summary" data-i18n="projects.project4.description">Executed end-to-end analysis of simulated enterprise breaches using a virtualized lab environment, reconstructing attack timelines from Email, Network, and Endpoint telemetry.</p>
+              <button class="btn" type="button" data-details><span data-i18n="projects.details">Details</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
+            <div class="details" hidden>
+              <ul class="dots">
+                <li data-i18n="projects.project4.bullet1">Email &amp; Traffic Analysis: Conducted malicious email header/content analysis and deep-packet inspection to identify C2 communication and exfiltration.</li>
+                <li data-i18n="projects.project4.bullet2">Endpoint &amp; EDR: Monitored system processes and used EDR tools to detect suspicious behaviors such as process injection and lateral movement.</li>
+                <li data-i18n="projects.project4.bullet3">SIEM &amp; Correlation: Aggregated logs into a SIEM to perform event correlation and detect multi-stage attacks.</li>
+                <li data-i18n="projects.project4.bullet4">Forensics &amp; Detection: Applied forensic methods to reconstruct timelines and developed detection rules.</li>
+              </ul>
+              <ul class="chips"><li>SIEM</li><li>Log Correlation</li><li>Email &amp; Traffic Analysis</li><li>Endpoint Protection</li></ul>
+            </div>
+          </article>
+        </div>
+        <div class="cards three" id="panel-certs" role="tabpanel" aria-labelledby="tab-certs" hidden>
+          <article class="cert edge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM8.500 13 7 22l5-3 5 3-1.500-9"/></svg><h3>Certified in Cybersecurity (CC)</h3><p>ISC2</p><p class="mono">2023</p></article>
+          <article class="cert edge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM8.500 13 7 22l5-3 5 3-1.500-9"/></svg><h3>CCST Cybersecurity</h3><p>Cisco</p><p class="mono">2023</p></article>
+          <article class="cert edge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM8.500 13 7 22l5-3 5 3-1.500-9"/></svg><h3>IT Specialist Network Security</h3><p>Pearson</p><p class="mono">2022</p></article>
+        </div>
+        <div id="panel-research" role="tabpanel" aria-labelledby="tab-research" hidden>
+          <article class="research edge">
+            <p class="tag-line" data-i18n="research.title">Ongoing research</p>
+            <h3 data-i18n="research.projectTitle">Cybersecurity Framework for Incident Response and Governance to Strengthen E-Government Resilience in Chad</h3>
+            <p data-i18n="research.description">Developing a comprehensive framework tailored for national digital infrastructures. This research utilizes Design Science Research methodology to integrate international standards (NIST CSF, ISO 27001, ISO 27035) into a localized governance model for effective threat mitigation.</p>
+            <ul class="chips"><li data-i18n="research.tag1">Incident Response</li><li data-i18n="research.tag2">Governance</li><li data-i18n="research.tag3">Design Science Research</li><li data-i18n="research.tag4">E-Government</li></ul>
+          </article>
+        </div>
+        <div class="cards stack" id="panel-stack" role="tabpanel" aria-labelledby="tab-stack" hidden>
+          <article class="panel">
+            <h3 data-i18n="skills.category1.title">Security Domains</h3>
+            <ul class="chips"><li data-i18n="skills.domain0">SOC Operations</li><li data-i18n="skills.domain1">Incident Response</li><li data-i18n="skills.domain2">Threat Detection</li><li data-i18n="skills.domain3">Governance &amp; Policies</li><li data-i18n="skills.domain4">Web Application Security</li><li data-i18n="skills.domain5">Vulnerability Assessment</li><li data-i18n="skills.domain6">Penetration Testing</li></ul>
+          </article>
+          <article class="panel">
+            <h3 data-i18n="skills.category2.title">Tools &amp; Technologies</h3>
+            <ul class="chips"><li>Splunk</li><li>Wazuh</li><li>Microsoft Sentinel</li><li>Wireshark</li><li>tcpdump</li><li>Metasploit</li><li>Nmap</li><li>Nessus</li></ul>
+          </article>
+          <article class="panel">
+            <h3 data-i18n="skills.category3.title">Frameworks &amp; Standards</h3>
+            <ul class="chips"><li>NIST CSF</li><li>ISO 27001</li><li>ISO 27035</li><li>MITRE ATT&amp;CK</li><li>OWASP Top 10</li><li>GDPR</li></ul>
+          </article>
+          <article class="panel">
+            <h3 data-i18n="skills.category4.title">Programming &amp; Systems</h3>
+            <ul class="chips"><li>Python</li><li>Bash Scripting</li><li>C/C++</li><li>Java</li><li>Linux Administration</li><li>Docker</li></ul>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Experience -->
-    <section id="experience" class="py-24 bg-slate-50">
-        <div class="container mx-auto px-4 md:px-6">
-            <div class="grid lg:grid-cols-2 gap-16">
-
-                <!-- Professional Experience -->
-                <div>
-                    <h2 class="text-4xl font-bold mb-12 text-slate-800">
-                        <span class="text-blue-600 font-mono">03.</span> <span data-i18n="sections.experience.title">Professional Experience</span>
-                    </h2>
-
-                    <div class="space-y-8">
-                        <div class="relative pl-8">
-                            <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-blue-600 border-4 border-white"></div>
-                            <div class="bg-white border border-slate-200 p-6 rounded-xl shadow-sm">
-                                <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-4">
-                                    <div>
-                                        <h3 class="text-xl font-bold text-slate-800 mb-1" data-i18n="experience.jobTitle">Cybersecurity Intern</h3>
-                                        <p class="text-blue-600 font-semibold mb-2" data-i18n="experience.company">SecIQ Technologies LLP, Bangalore, India</p>
-                                        <p class="text-slate-600 font-medium" data-i18n="experience.role">Web Application VAPT & DevSecOps</p>
-                                    </div>
-                                    <span class="bg-blue-100 text-blue-700 font-mono text-sm px-3 py-1 rounded-full mt-2 sm:mt-0" data-i18n="experience.period">
-                                        Feb 2025 - June 2025
-                                    </span>
-                                </div>
-                                <ul class="space-y-3 text-slate-600">
-                                    <li class="flex items-start gap-3">
-                                        <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                                        <span data-i18n="experience.bullet1">Conducted comprehensive vulnerability assessments using OWASP Top 10 methodology</span>
-                                    </li>
-                                    <li class="flex items-start gap-3">
-                                        <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                                        <span data-i18n="experience.bullet2">Performed penetration testing to identify and document system vulnerabilities</span>
-                                    </li>
-                                    <li class="flex items-start gap-3">
-                                        <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                                        <span data-i18n="experience.bullet3">Analyzed security incidents and developed detailed remediation strategies</span>
-                                    </li>
-                                    <li class="flex items-start gap-3">
-                                        <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                                        <span data-i18n="experience.bullet4">Integrated automated security testing within CI/CD pipelines for DevSecOps</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Research -->
-                <div>
-                    <h2 class="text-4xl font-bold mb-12 text-slate-800 flex items-center gap-3">
-                        <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
-                        </svg>
-                        <span data-i18n="research.status">Current Research</span>
-                    </h2>
-
-                    <div class="bg-white border border-slate-200 p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
-                        <div class="flex items-center justify-between mb-6">
-                            <span class="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-sm font-medium" data-i18n="research.title">
-                                OnGoing Research
-                            </span>
-                            <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
-                            </svg>
-                        </div>
-
-                        <h3 class="text-2xl font-bold mb-4 text-slate-800 leading-tight" data-i18n="research.projectTitle">
-                            Cybersecurity Framework for Incident Response and Governance
-                        </h3>
-
-                        <p class="text-slate-600 mb-6 leading-relaxed" data-i18n="research.description">
-                            Developing a comprehensive framework tailored for national digital infrastructures in Chad.
-                            This research utilizes Design Science Research methodology to integrate international standards
-                            (NIST CSF, ISO 27001, ISO 27035) into a localized governance model for effective threat mitigation
-                            and enhanced e-government resilience.
-                        </p>
-
-                        <div class="flex flex-wrap gap-2">
-                            <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-sm font-medium" data-i18n="research.tag1">Incident Response</span>
-                            <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-sm font-medium" data-i18n="research.tag2">Governance</span>
-                            <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-sm font-medium" data-i18n="research.tag3">Design Science Research</span>
-                            <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-sm font-medium" data-i18n="research.tag4">E-Government</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <h2 class="section-title" data-i18n="sections.contact.title">Get in Touch</h2>
+        <p class="section-sub" data-i18n="contact.subtitle">Interested in collaboration, research, or security consulting?</p>
+        <div class="contact-grid">
+          <form class="panel" id="contact-form">
+            <h3 class="gradient" data-i18n="contact.formTitle">Send a message</h3>
+            <label for="name" data-i18n="contact.name">Name</label>
+            <input id="name" name="name" autocomplete="name" required>
+            <label for="email" data-i18n="contact.emailLabel">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <label for="message" data-i18n="contact.message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+            <button class="btn btn-primary" type="submit"><span data-i18n="contact.sendMessage">Send Message</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></button>
+            <p class="form-note" data-i18n="contact.note">This opens your email app with the message ready to send.</p>
+          </form>
+          <div class="panel">
+            <h3 class="gradient" data-i18n="contact.quick">Quick connect</h3>
+            <p data-i18n="contact.quickText">Find me on my professional channels or copy my email address.</p>
+            <a class="link-row" href="https://www.linkedin.com/in/hamidcherifissa" target="_blank" rel="noopener"><span class="link-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v11M4 4v.5M9 20V9M9 13c0-5 9-6 9 0v7"/></svg></span><div><b>LinkedIn</b><span class="mono">/in/hamidcherifissa</span></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="link-row" href="https://github.com/hamid-cherif" target="_blank" rel="noopener"><span class="link-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2m12 4v-3.5c0-1 .1-1.400-.5-2 2.800-.3 5.500-1.400 5.500-6a4.600 4.600 0 0 0-1.300-3.200 4.200 4.200 0 0 0-.1-3.200s-1.100-.3-3.500 1.300a12 12 0 0 0-6.200 0C6.500 2.800 5.400 3.100 5.400 3.100a4.200 4.200 0 0 0-.1 3.200A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.6-.6 1.200-.5 2V21"/></svg></span><div><b>GitHub</b><span class="mono">@hamid-cherif</span></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <div class="link-row"><span class="link-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg></span><div><b>Email</b><a class="mono" href="mailto:hamid.cherif.dev@gmail.com">hamid.cherif.dev<wbr>@gmail.com</a></div><button class="btn" id="copy-email" type="button"><span data-i18n="contact.copy">Copy</span></button></div>
+            <ul class="chips" aria-label="Languages"><li data-i18n="contact.english">English</li><li data-i18n="contact.french">French</li><li data-i18n="contact.arabic">Arabic</li></ul>
+          </div>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Projects -->
-    <section id="projects" class="py-24 bg-white">
-        <div class="container mx-auto px-4 md:px-6">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-bold mb-4 text-slate-800">
-                    <span class="text-blue-600 font-mono">04.</span> <span data-i18n="sections.projects.title">Projects & Certifications</span>
-                </h2>
-                <p class="text-slate-600 max-w-2xl mx-auto" data-i18n="projects.subtitle">
-                    Hands-on implementation of security concepts and industry-recognized qualifications.
-                </p>
-            </div>
+  <footer>
+    <div class="wrap foot-in">
+      <b>hamidcherif</b>
+      <div><p data-i18n="contact.footer">Securing the digital frontier, one packet at a time.</p><p data-i18n="contact.copyright">© 2026 Hamid Cherif Issa. All rights reserved.</p></div>
+      <a class="btn" href="#hero"><span data-i18n="footer.top">Back to top</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></a>
+    </div>
+  </footer>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8 mb-20">
-                <div class="bg-white border border-slate-200 hover:border-blue-300 p-6 rounded-xl transition-all hover:shadow-lg hover:-translate-y-1">
-                        <div class="flex flex-row items-start gap-4 mb-4">
-                        <div class="p-3 rounded-lg bg-blue-50 border border-blue-200">
-                            <svg class="w-10 h-10 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h3 class="text-xl font-bold mb-2 text-slate-800" data-i18n="projects.project1.title">Web App Penetration Testing</h3>
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">Burp Suite</span>
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">OWASP</span>
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">Manual Testing</span>
-                            </div>
-                        </div>
-                    </div>
-                    <p class="text-slate-600 text-base mb-4" data-i18n="projects.project1.description">
-                        Conducted a comprehensive security assessment of a vulnerable API-centric application to identify and exploit critical flaws categorized under the OWASP Top 10 (2021).
-                    </p>
-                    <ul class="space-y-3 text-slate-600">
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                            <span data-i18n="projects.project1.bullet1">A01 - Broken Access Control: Exploited BOLA and IDOR vulnerabilities to access unauthorized vehicle data and mechanic reports; achieved full Account Takeover by bypassing OTP rate-limiting via API version downgrading (v3 to v2).</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                            <span data-i18n="projects.project1.bullet2">A05 - Security Misconfiguration: Identified excessive data exposure and dangerous HTTP methods on public endpoints; executed a Layer 7 DoS by exploiting missing rate limits.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <span data-i18n="projects.project1.bullet3">Defense & Remediation: Developed actionable mitigation strategies including Role-Based Access Control (RBAC) implementation and secure header configurations to enhance organizational resilience.</span>
-                        </li>
-                    </ul>
-                </div>
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-in">
+      <div class="dialog-top"><h2 id="dialog-title"></h2><button class="tool" id="dialog-close" type="button" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <p id="dialog-text"></p>
+      <div id="dialog-body"></div>
+    </div>
+  </dialog>
 
-                <div class="bg-white border border-slate-200 hover:border-blue-300 p-6 rounded-xl transition-all hover:shadow-lg hover:-translate-y-1">
-                    <div class="flex flex-row items-start gap-4 mb-4">
-                        <div class="p-3 rounded-lg bg-blue-50 border border-blue-200">
-                            <svg class="w-10 h-10 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h3 class="text-xl font-bold mb-2 text-slate-800" data-i18n="projects.project2.title">ARP Cache Poisoning Tool</h3>
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">Python</span>
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">Scapy</span>
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">Networking</span>
-                            </div>
-                        </div>
-                    </div>
-                    <p class="text-slate-600 text-base mb-4" data-i18n="projects.project2.description">
-                        Developed a Python-based security tool to demonstrate the vulnerabilities of the Address Resolution Protocol (ARP) and evaluate network resilience against Man-in-the-Middle (MitM) attacks.
-                    </p>
-                    <ul class="space-y-3 text-slate-600">
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                            <span data-i18n="projects.project2.bullet1">Adversary Simulation: Engineered a script using Scapy to inject spoofed ARP replies, poisoning the ARP cache to redirect traffic through an attacker machine.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                            <span data-i18n="projects.project2.bullet2">Traffic Interception: Utilized Wireshark to intercept and analyze captured network traffic demonstrating eavesdropping on redirected communications.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <span data-i18n="projects.project2.bullet3">Defense Implementation: Documented countermeasures such as Static ARP entries to prevent dynamic cache manipulation.</span>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="bg-white border border-slate-200 hover:border-blue-300 p-6 rounded-xl transition-all hover:shadow-lg hover:-translate-y-1">
-                    <div class="flex flex-row items-start gap-4 mb-4">
-                        <div class="p-3 rounded-lg bg-blue-50 border border-blue-200">
-                            <svg class="w-10 h-10 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h3 class="text-xl font-bold mb-2 text-slate-800" data-i18n="projects.project3.title">Packet Sniffer & Analyzer</h3>
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">Python</span>
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">Sockets</span>
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">Traffic Analysis</span>
-                            </div>
-                        </div>
-                    </div>
-                    <p class="text-slate-600 text-base mb-4" data-i18n="projects.project3.description">
-                        Developed a custom network monitoring tool using Python and raw sockets to capture and dissect live TCP/IP traffic for real-time security analysis.
-                    </p>
-                    <ul class="space-y-3 text-slate-600">
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                            <span data-i18n="projects.project3.bullet1">Custom Protocol Dissection: Engineered a packet parser to decode Ethernet frames and IP/TCP headers extracting source/destination IPs, ports, and flags.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                            <span data-i18n="projects.project3.bullet2">Real-time Traffic Monitoring: Implemented a low-level socket interface to intercept live data streams for visibility into protocol communications.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                            <span data-i18n="projects.project3.bullet3">Anomaly Detection: Designed logic to identify suspicious patterns like port scanning or unusual traffic volume.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                            <span data-i18n="projects.project3.bullet4">Operational Security: Documented specifications for deploying the sniffer in a secure, monitored environment.</span>
-                        </li>
-                    </ul>
-
-                </div>
-
-                <div class="bg-white border border-slate-200 hover:border-blue-300 p-6 rounded-xl transition-all hover:shadow-lg hover:-translate-y-1">
-                    <div class="flex flex-row items-start gap-4 mb-4">
-                        <div class="p-3 rounded-lg bg-blue-50 border border-blue-200">
-                            <svg class="w-10 h-10 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h3 class="text-xl font-bold mb-2 text-slate-800" data-i18n="projects.project4.title">SOC Analysis 101</h3>
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">SIEM</span>
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">Log Correlation</span>
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">Email & Traffic Analysis</span>
-                                <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-xs font-medium">Endpoint Protection</span>
-                            </div>
-                        </div>
-                    </div>
-                    <p class="text-slate-600 text-base mb-4" data-i18n="projects.project4.description">
-                        Executed end-to-end analysis of simulated enterprise breaches using a virtualized lab environment. Performed deep-dive investigation into Email, Network, and Endpoint telemetry to reconstruct attack timelines and identify root causes.
-                    </p>
-                    <ul class="space-y-3 text-slate-600">
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                            <span data-i18n="projects.project4.bullet1">Email & Traffic Analysis: Conducted malicious email header/content analysis and deep-packet inspection to identify C2 communication and exfiltration.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                            <span data-i18n="projects.project4.bullet2">Endpoint & EDR: Monitored system processes and used EDR tools to detect suspicious behaviors such as process injection and lateral movement.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                            <span data-i18n="projects.project4.bullet3">SIEM & Correlation: Aggregated logs into a SIEM to perform event correlation and detect multi-stage attacks.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
-                            <span data-i18n="projects.project4.bullet4">Forensics & Detection: Applied forensic methods to reconstruct timelines and developed detection rules.</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-8 md:p-12">
-                <div class="flex flex-col md:flex-row items-center gap-8 md:gap-16">
-                    <div class="text-center md:text-left">
-                        <h3 class="text-2xl font-bold mb-2 flex items-center gap-2 justify-center md:justify-start" data-i18n="projects_meta.certifications">
-                            <svg class="text-yellow-500 w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path>
-                            </svg> Certifications
-                        </h3>
-                        <p class="text-slate-600" data-i18n="projects_meta.certifications_sub">Validated skills by industry leaders.</p>
-                    </div>
-
-                    <div class="flex-1 grid gap-4 w-full">
-                        <div class="bg-white border border-slate-200 p-4 rounded-lg flex items-center justify-between hover:border-blue-300 transition-colors">
-                            <div>
-                                <div class="font-bold text-slate-800">Certified in Cybersecurity (CC)</div>
-                                <div class="text-sm text-slate-500">ISC2</div>
-                            </div>
-                            <span class="border border-slate-300 px-2 py-1 rounded font-mono text-sm text-slate-600">2023</span>
-                        </div>
-                        <div class="bg-white border border-slate-200 p-4 rounded-lg flex items-center justify-between hover:border-blue-300 transition-colors">
-                            <div>
-                                <div class="font-bold text-slate-800">CCST Cybersecurity</div>
-                                <div class="text-sm text-slate-500">Cisco</div>
-                            </div>
-                            <span class="border border-slate-300 px-2 py-1 rounded font-mono text-sm text-slate-600">2023</span>
-                        </div>
-                        <div class="bg-white border border-slate-200 p-4 rounded-lg flex items-center justify-between hover:border-blue-300 transition-colors">
-                            <div>
-                                <div class="font-bold text-slate-800">IT Specialist Network Security</div>
-                                <div class="text-sm text-slate-500">Pearson</div>
-                            </div>
-                            <span class="border border-slate-300 px-2 py-1 rounded font-mono text-sm text-slate-600">2022</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="py-24 bg-slate-50">
-        <div class="container mx-auto px-4 md:px-6">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-bold mb-4 text-slate-800">
-                    <span class="text-blue-600 font-mono">05.</span> <span data-i18n="sections.skills.title">Technical Arsenal</span>
-                </h2>
-                <p class="text-slate-600 max-w-2xl mx-auto" data-i18n="sections.skills.subtitle">
-                    Comprehensive toolkit for cybersecurity operations, threat detection, and security governance.
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="bg-white border border-slate-200 hover:border-blue-300 p-6 rounded-xl transition-all hover:shadow-lg hover:-translate-y-1">
-                    <div class="flex items-center gap-3 mb-6">
-                        <div class="p-2 rounded-lg bg-blue-50 border border-blue-200">
-                            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
-                            </svg>
-                        </div>
-                        <h3 class="font-bold text-lg text-slate-800" data-i18n="skills.category1.title">Security Domains</h3>
-                    </div>
-                    <ul class="space-y-3">
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-blue-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category1.items.0">SOC Operations</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-blue-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category1.items.1">Incident Response</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-blue-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category1.items.2">Threat Detection</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-blue-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category1.items.3">Governance & Policies</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-blue-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category1.items.4">Web Application Security</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-blue-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category1.items.5">Vulnerability Assessment</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-blue-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category1.items.6">Penetration Testing</span>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="bg-white border border-slate-200 hover:border-blue-300 p-6 rounded-xl transition-all hover:shadow-lg hover:-translate-y-1">
-                    <div class="flex items-center gap-3 mb-6">
-                        <div class="p-2 rounded-lg bg-blue-50 border border-blue-200">
-                            <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-                            </svg>
-                        </div>
-                        <h3 class="font-bold text-lg text-slate-800" data-i18n="skills.category2.title">Tools & Technologies</h3>
-                    </div>
-                    <ul class="space-y-3">
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-indigo-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category2.items.0">Splunk</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-indigo-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category2.items.1">Wazuh</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-indigo-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category2.items.2">Microsoft Sentinel</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-indigo-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category2.items.3">Wireshark</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-indigo-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category2.items.4">tcpdump</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-indigo-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category2.items.5">Metasploit</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-indigo-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category2.items.6">Nmap</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-indigo-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category2.items.7">Nessus</span>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="bg-white border border-slate-200 hover:border-blue-300 p-6 rounded-xl transition-all hover:shadow-lg hover:-translate-y-1">
-                    <div class="flex items-center gap-3 mb-6">
-                        <div class="p-2 rounded-lg bg-blue-50 border border-blue-200">
-                            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
-                            </svg>
-                        </div>
-                        <h3 class="font-bold text-lg text-slate-800" data-i18n="skills.category3.title">Frameworks & Standards</h3>
-                    </div>
-                    <ul class="space-y-3">
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-purple-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category3.items.0">NIST CSF</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-purple-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category3.items.1">ISO 27001</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-purple-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category3.items.2">ISO 27035</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-purple-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category3.items.3">MITRE ATT&CK</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-purple-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category3.items.4">OWASP Top 10</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-purple-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category3.items.5">GDPR</span>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="bg-white border border-slate-200 hover:border-blue-300 p-6 rounded-xl transition-all hover:shadow-lg hover:-translate-y-1">
-                    <div class="flex items-center gap-3 mb-6">
-                        <div class="p-2 rounded-lg bg-blue-50 border border-blue-200">
-                            <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path>
-                            </svg>
-                        </div>
-                        <h3 class="font-bold text-lg text-slate-800" data-i18n="skills.category4.title">Programming & Systems</h3>
-                    </div>
-                    <ul class="space-y-3">
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-orange-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category4.items.0">Python</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-orange-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category4.items.1">Bash Scripting</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-orange-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category4.items.2">C/C++</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-orange-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category4.items.3">Java</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-orange-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category4.items.4">Linux Administration</span>
-                        </li>
-                        <li class="flex items-center text-sm text-slate-600">
-                            <span class="w-2 h-2 bg-orange-500 rounded-full mr-3 flex-shrink-0"></span>
-                            <span data-i18n="skills.category4.items.5">Docker</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="py-24 bg-white relative border-t border-slate-200">
-        <div class="container mx-auto px-4 md:px-6">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-bold mb-4 text-slate-800">
-                    <span class="text-blue-600 font-mono">06.</span> <span data-i18n="sections.contact.title">Get in Touch</span>
-                </h2>
-                <p class="text-slate-600 max-w-2xl mx-auto" data-i18n="contact.subtitle">
-                    Interested in collaboration, research, or security consulting?
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto items-center">
-                <div>
-                    <h3 class="text-xl font-bold mb-6 text-slate-800" data-i18n="contact.contactInfo">Contact Information</h3>
-                    <div class="space-y-6">
-                        <div class="p-6 bg-slate-50 border border-slate-200 hover:border-blue-300 flex items-center gap-4 transition-colors rounded-lg">
-                            <div class="bg-blue-50 p-3 rounded-full border border-blue-200">
-                                <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-                                </svg>
-                            </div>
-                            <div class="min-w-0">
-                                <div class="font-bold text-sm text-slate-500 uppercase tracking-wider" data-i18n="contact.email">Email</div>
-                                <a href="mailto:hamid.cherif.dev@gmail.com" class="[overflow-wrap:anywhere] text-slate-800 hover:text-blue-600 transition-colors">hamid.cherif.dev<wbr>@gmail.com</a>
-                            </div>
-                        </div>
-
-                        <div class="p-6 bg-slate-50 border border-slate-200 hover:border-blue-300 flex items-center gap-4 transition-colors rounded-lg">
-                            <div class="bg-blue-50 p-3 rounded-full border border-blue-200">
-                                <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8a6 6 0 019 5v1a2 2 0 01-2 2H5a2 2 0 01-2-2v-1a6 6 0 016-6z"></path>
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 11a4 4 0 018 0v1H8v-1z"></path>
-                                </svg>
-                            </div>
-                            <div>
-                                <div class="font-bold text-sm text-slate-500 uppercase tracking-wider" data-i18n="contact.linkedin">LinkedIn</div>
-                                <a href="https://www.linkedin.com/in/hamidcherifissa" class="text-slate-800 hover:text-blue-600 transition-colors">/in/hamidcherifissa</a>
-                            </div>
-                        </div>
-
-                        <div class="mt-8">
-                            <h4 class="flex items-center gap-2 font-bold mb-4 text-slate-800">
-                                <svg class="w-5 h-5 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-5 5 5"></path>
-                                </svg>
-                                <span data-i18n="contact.languages">Languages</span>
-                            </h4>
-                            <div class="flex gap-4">
-                                <div class="px-4 py-2 bg-slate-100 border border-slate-200 rounded text-sm text-slate-700 font-medium" data-i18n="contact.english">English</div>
-                                <div class="px-4 py-2 bg-slate-100 border border-slate-200 rounded text-sm text-slate-700 font-medium" data-i18n="contact.french">French</div>
-                                <div class="px-4 py-2 bg-slate-100 border border-slate-200 rounded text-sm text-slate-700 font-medium" data-i18n="contact.arabic">Arabic</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="w-64 h-64 min-[375px]:w-80 min-[375px]:h-80 logo-gradient rounded-2xl flex items-center justify-center mx-auto">
-                    <svg class="w-full h-full text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
-                    </svg>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-slate-100 border-t border-slate-200 py-8">
-        <div class="container mx-auto px-4 text-center">
-            <div class="flex justify-center items-center gap-2 mb-4 font-mono text-xl font-bold text-blue-600">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
-                </svg>
-                <span>hamidcherif<span class="text-slate-800">.com</span></span>
-            </div>
-            <p class="text-slate-600 text-sm font-mono mb-4" data-i18n="contact.footer">
-                Securing the digital frontier, one packet at a time.
-            </p>
-            <div class="text-xs text-slate-500" data-i18n="contact.copyright">
-                &copy; 2025 Hamid Cherif Issa. All rights reserved.
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
