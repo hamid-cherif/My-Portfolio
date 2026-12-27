@@ -1,7 +1,7 @@
 /* French text. Each key matches a data-i18n attribute in index.html */
 const french = {
   "projects.project1.tag": "Sécurité web · VAPT",
-  "projects.project1.description": "Audit de sécurité complet d'une application financière simulée identifiant les vulnérabilités critiques du OWASP Top 10, notamment SQL Injection et Broken Access Control.",
+  "projects.project1.description": "Audit de sécurité complet d'une application simulée de services automobiles identifiant les vulnérabilités critiques du OWASP Top 10, notamment SQL Injection et Broken Access Control.",
   "projects.details": "Détails",
   "projects.project1.bullet1": "A01 - Broken Access Control : Exploitation de BOLA et IDOR pour accéder à des données non autorisées et rapports ; prise de contrôle de compte via contournement d'OTP par rétrogradation d'API (v3 → v2).",
   "projects.project1.bullet2": "A05 - Security Misconfiguration : Identification d'une exposition excessive de données et de méthodes HTTP dangereuses sur des endpoints publics ; simulation d'une perturbation de type Layer 7 DoS due à l'absence de limites de débit.",
@@ -55,7 +55,7 @@ const french = {
   "education.item1.title": "MSc en informatique (recherche), cybersécurité",
   "education.item1.institution": "Asia Pacific University (APU), Kuala Lumpur, Malaisie",
   "education.item1.text": "Programme de maîtrise avancé axé sur la recherche spécialisé en cybersécurité, se concentrant sur les menaces de pointe, les stratégies défensives et les solutions de sécurité innovantes.",
-  "education.item1.period": "2025 - Présent",
+  "education.item1.period": "2026 - Présent",
   "education.item2.title": "Licence en cybersécurité",
   "education.item2.institution": "Reva University, Bangalore, Inde",
   "education.item2.text": "Licence en cybersécurité fournissant une base rigoureuse en piratage éthique et sécurité réseau, reliant l'architecture de sécurité technique à la gestion stratégique de la sécurité de l'information et à la confidentialité des données pour assurer une résilience organisationnelle complète.",
