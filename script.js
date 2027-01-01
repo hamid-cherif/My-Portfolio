@@ -297,7 +297,7 @@ $$('[data-details]').forEach((button) => button.addEventListener('click', () => 
   const card = button.closest('.project');
   $('#dialog-title').textContent = $('h3', card).textContent;
   $('#dialog-text').textContent = $('.summary', card).textContent;
-  $('#dialog-body').innerHTML = $('.details', card).innerHTML;
+  $('#dialog-body').replaceChildren(...$('.details', card).cloneNode(true).childNodes);
   dialog.showModal();
 }));
 $('#dialog-close').addEventListener('click', () => dialog.close());

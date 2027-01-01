@@ -2,12 +2,12 @@
   "name": "Hamid Cherif Issa - Cybersecurity Portfolio",
   "short_name": "HC Portfolio",
   "description": "Cybersecurity Researcher and Security Analyst specializing in Web Application Security, Incident Response, and Governance.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#f8fafc",
   "theme_color": "#2563eb",
   "orientation": "portrait-primary",
-  "scope": "/",
+  "scope": "./",
   "icons": [
     {
       "src": "public/favicon.jpg",

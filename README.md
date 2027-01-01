@@ -71,8 +71,11 @@ style.css          Layout and theme colors
 script.js          French text and interactions
 manifest.json      Web app settings
 attached_assets/   Photo, CV and preview image
+fonts/             Fonts, hosted with the site
 public/            Site icon
 ```
+
+A Content Security Policy limits the page to files from this site, and there is no tracking. To report a security problem, see [SECURITY.md](SECURITY.md).
 
 ### Run it locally
 
